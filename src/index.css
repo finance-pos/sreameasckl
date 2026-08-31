@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', serif;
+}
+
+.font-heading {
+  font-family: 'Outfit', sans-serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom Earthy Gradients & Textures */
+.bg-earth-pattern {
+  background-image: radial-gradient(#2D6A4F10 1px, transparent 1px), radial-gradient(#D9773610 1px, #FAF8F5 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+.bg-leaf-gradient {
+  background: linear-gradient(135deg, #133E2B 0%, #1B4D3E 50%, #2D6A4F 100%);
+}
+
+.bg-warm-sand {
+  background-color: #FAF8F5;
+}
+
+.bg-soft-earth {
+  background-color: #F4F1EA;
+}
+
+.bg-forest-dark {
+  background-color: #112A1E;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F1EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #8FA89B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #52796F;
+}
